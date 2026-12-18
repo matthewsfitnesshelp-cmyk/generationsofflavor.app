@@ -1,0 +1,45 @@
+/* Terms of Service and Privacy Policy, in the look of the app. */
+:root {
+  --amber: #D4920B; --amber-dark: #AD7300; --sage: #6B8F71; --terracotta: #C17B54;
+  --bg: #FAF6F0; --card: #F3EDE4; --line: #E6DCCD; --text: #2A2320; --sub: #7A7168;
+  --tint: rgba(212, 146, 11, 0.14);
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #1C1917; --card: #292420; --line: #3A332D; --text: #F5F0EA; --sub: #ADA69E;
+    --tint: rgba(212, 146, 11, 0.22); }
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Roboto', system-ui, sans-serif; background: var(--bg); color: var(--text);
+  line-height: 1.6; -webkit-font-smoothing: antialiased; }
+.page { max-width: 720px; margin: 0 auto; padding: 28px 20px 48px; }
+.brand { display: inline-flex; align-items: center; gap: 10px; color: var(--amber);
+  font-weight: 700; font-size: 15px; text-decoration: none; margin-bottom: 28px; }
+.brand .mark { width: 36px; height: 36px; border-radius: 12px; background: var(--tint);
+  display: grid; place-items: center; font-size: 20px; }
+h1 { font-size: 32px; font-weight: 800; line-height: 1.2; letter-spacing: -0.3px; }
+.updated { color: var(--sub); font-size: 14px; margin: 6px 0 20px; }
+.intro { font-size: 16px; color: var(--sub); margin-bottom: 28px; }
+.label { font-size: 13px; font-weight: 700; letter-spacing: 1.2px; text-transform: uppercase;
+  color: var(--sub); margin: 32px 4px 12px; }
+.card { background: var(--card); border-radius: 24px; padding: 22px 22px 10px; margin-bottom: 14px; }
+.card.plan { background: var(--tint); }
+.card h2 { display: flex; align-items: center; gap: 12px; font-size: 19px; font-weight: 700;
+  margin-bottom: 12px; }
+.card h2 .n { flex: none; width: 34px; height: 34px; border-radius: 11px; background: var(--tint);
+  color: var(--amber-dark); display: grid; place-items: center; font-size: 15px; font-weight: 800; }
+@media (prefers-color-scheme: dark) { .card h2 .n { color: var(--amber); } }
+.card.plan h2 .n { background: var(--amber); color: #fff; }
+p, li { font-size: 15.5px; color: var(--sub); margin-bottom: 12px; }
+p strong, li strong { color: var(--text); font-weight: 600; }
+ul { padding-left: 20px; }
+li { margin-bottom: 8px; }
+li::marker { color: var(--amber); }
+.prices { display: flex; gap: 10px; flex-wrap: wrap; margin: 4px 0 14px; }
+.price { flex: 1 1 140px; background: var(--bg); border-radius: 16px; padding: 12px 16px; }
+.price b { display: block; color: var(--text); font-size: 20px; font-weight: 800; }
+.price span { color: var(--sub); font-size: 13px; }
+a { color: var(--amber); font-weight: 500; }
+.footer { margin-top: 36px; padding-top: 20px; border-top: 1px solid var(--line); text-align: center;
+  font-size: 13px; color: var(--sub); }
+.footer a { margin: 0 8px; text-decoration: none; }
+.footer p { font-size: 13px; margin: 10px 0 0; }
